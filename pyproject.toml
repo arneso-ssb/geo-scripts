@@ -1,7 +1,15 @@
 [project]
 name = "geo-scripts"
 version = "0.1.0"
-description = "Add your description here"
+description = "Scripts for working with geographic data in Norway."
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "httpx>=0.28.1",
+    "pyproj>=3.7.2",
+]
+
+[dependency-groups]
+dev = [
+    "playwright>=1.58.0",
+]
